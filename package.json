@@ -1,0 +1,18 @@
+{
+  "name": "agent-gallery",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@langchain/core": "1.1.48",
+    "@langchain/openai": "1.4.7",
+    "deepagents": "1.10.2",
+    "langchain": "1.4.4"
+  }
+}
